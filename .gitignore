@@ -1,0 +1,15 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+ios/Pods/
+android/.gradle/
+android/app/build/
+*.iml
+.idea/
+.vscode/
+pubspec.lock
+# Platform cruft
+.DS_Store
+Thumbs.db

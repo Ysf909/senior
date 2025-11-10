@@ -1,0 +1,2 @@
+
+class SettingsModel { const SettingsModel(); }
